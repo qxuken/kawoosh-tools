@@ -28,7 +28,7 @@ return {
       args = { "--lsp", "--stdio" },
       roots = { "tsconfig.json", "jsconfig.json", "package.json" },
       install = {
-        npm = { "typescript@7.0.2" },
+        npm = { "typescript@7.1.2" },
       },
     },
   },
